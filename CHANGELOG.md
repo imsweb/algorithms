@@ -4,6 +4,7 @@
 
 - Fixed missing code 9819 in SEER Site Recode algorithm version 2008.
 - Fixed PRCDA algorithm returning 0 instead of 9 for unknown counties in states that now have PRCDA counties (like MD and TN); the states where every county is non-PRCDA are now computed from the PRCDA data. 
+- Updated dependencies.
 
 **Changes in version 5.11**
 
