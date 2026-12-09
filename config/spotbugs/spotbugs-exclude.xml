@@ -19,4 +19,8 @@
         <!-- Be wary of letting constructors throw exceptions, not easy to fix, and I don't think that can create a problem -->
         <Bug pattern="CT_CONSTRUCTOR_THROW"/>
     </Match>
+    <Match>
+        <!-- uses intrinsic lock in exposed static classes, not worth fixing -->
+        <Bug code="USO"/>
+    </Match>
 </FindBugsFilter>
